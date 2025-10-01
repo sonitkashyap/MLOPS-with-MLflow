@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/902543148242863591/f500dc15bf494bd1afd37af3a5fa3bac/artifacts
+deleted_time: 1759248007368
+end_time: 1759247815237
+entry_point_name: ''
+experiment_id: '902543148242863591'
+lifecycle_stage: deleted
+run_id: f500dc15bf494bd1afd37af3a5fa3bac
+run_name: abundant-cub-797
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759247813478
+status: 4
+tags: []
+user_id: SONIT

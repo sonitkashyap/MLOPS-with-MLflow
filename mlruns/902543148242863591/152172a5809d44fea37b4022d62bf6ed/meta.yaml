@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/902543148242863591/152172a5809d44fea37b4022d62bf6ed/artifacts
+end_time: 1759298919823
+entry_point_name: ''
+experiment_id: '902543148242863591'
+lifecycle_stage: active
+run_id: 152172a5809d44fea37b4022d62bf6ed
+run_name: powerful-vole-911
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759298919029
+status: 4
+tags: []
+user_id: SONIT

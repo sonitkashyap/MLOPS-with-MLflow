@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/902543148242863591/8597583c54614d0ba69915364b231aea/artifacts
+end_time: 1759245766232
+entry_point_name: ''
+experiment_id: '902543148242863591'
+lifecycle_stage: active
+run_id: 8597583c54614d0ba69915364b231aea
+run_name: secretive-midge-327
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759245764491
+status: 3
+tags: []
+user_id: SONIT

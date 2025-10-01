@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/902543148242863591/ca5b840312ab450da8c9f643b7234157/artifacts
+deleted_time: 1759298853136
+end_time: 1759298750326
+entry_point_name: ''
+experiment_id: '902543148242863591'
+lifecycle_stage: deleted
+run_id: ca5b840312ab450da8c9f643b7234157
+run_name: suave-vole-46
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759298748272
+status: 4
+tags: []
+user_id: SONIT

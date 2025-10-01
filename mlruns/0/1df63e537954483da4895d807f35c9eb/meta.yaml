@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/1df63e537954483da4895d807f35c9eb/artifacts
+end_time: 1759242142022
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1df63e537954483da4895d807f35c9eb
+run_name: treasured-whale-930
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759242139785
+status: 3
+tags: []
+user_id: SONIT

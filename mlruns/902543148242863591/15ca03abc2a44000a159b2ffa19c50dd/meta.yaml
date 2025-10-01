@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/902543148242863591/15ca03abc2a44000a159b2ffa19c50dd/artifacts
+end_time: 1759248027621
+entry_point_name: ''
+experiment_id: '902543148242863591'
+lifecycle_stage: active
+run_id: 15ca03abc2a44000a159b2ffa19c50dd
+run_name: blushing-sheep-716
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759248005879
+status: 3
+tags: []
+user_id: SONIT
